@@ -280,7 +280,7 @@
 <body>
 
   <div class="contenedor">
-    <h1>Campaña de exhibidores lunes 16 de noviembre</h1>
+    <h1>Campaña de exhibidores sábado 26 de diciembre</h1>
     <p class="subtitulo">Selecciona el punto y el horario de tu preferencia. Escribe los nombres de dos o tres personas que estarán presentes en ese turno</p>
   </div>
 
